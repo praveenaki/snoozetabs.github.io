@@ -9,7 +9,7 @@ Customize Snooze Tabs to match your schedule and preferences.
 ### Start of Day
 **Default:** 8:00 AM
 
-When "Tomorrow" and "Next Week" snoozes wake up.
+When "Tomorrow", "Next Week" and "Next Month" snoozes wake up.
 
 - Early bird? Set to 6:00 AM
 - Night owl? Set to 10:00 AM
@@ -23,7 +23,7 @@ When "This Evening" and "Tomorrow Evening" snoozes wake up.
 - Work late? Set to 8:00 PM
 
 ### Later Today
-**Default:** 15 minutes
+**Default:** 60 minutes
 
 How far in the future "Later Today" schedules.
 

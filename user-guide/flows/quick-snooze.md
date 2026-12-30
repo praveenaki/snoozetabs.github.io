@@ -10,12 +10,12 @@ flowchart TD
 
     D -->|Quick snooze| E[Click preset button]
     E --> F{Which preset?}
-    F -->|Later Today| G[+15 min]
+    F -->|Later Today| G[+1 hour]
     F -->|This Evening| H[Today 6 PM]
     F -->|Tomorrow| I[Tomorrow 8 AM]
     F -->|This Weekend| J[Saturday 10 AM]
     F -->|Next Week| K[Monday 8 AM]
-    F -->|Next Month| L[1st of next month]
+    F -->|Next Month| L[Same date next month, 8 AM]
 
     G --> M[Tab closes]
     H --> M

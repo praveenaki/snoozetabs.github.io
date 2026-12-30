@@ -6,13 +6,13 @@ Snooze tabs instantly with one click using pre-configured time presets.
 
 | Preset | When it wakes | Best for |
 |--------|---------------|----------|
-| **Later Today** | Current time + 15 min (configurable) | Quick break, meeting ends soon |
+| **Later Today** | Current time + 1 hour (configurable) | Quick break, meeting ends soon |
 | **This Evening** | Today at 6:00 PM (configurable) | After work reading |
 | **Tomorrow** | Tomorrow at 8:00 AM (configurable) | Next day tasks |
 | **Tomorrow Evening** | Tomorrow at 6:00 PM | End of next day |
 | **This Weekend** | Saturday at 10:00 AM (configurable) | Weekend reading |
 | **Next Week** | Monday at 8:00 AM (configurable) | Next week tasks |
-| **Next Month** | 1st of next month | Long-term items |
+| **Next Month** | Same date next month at 8:00 AM (configurable) | Long-term items |
 
 ## How Presets Work
 
@@ -49,9 +49,9 @@ Go to **Settings** to adjust default times:
 
 | Setting | Default | Affects |
 |---------|---------|---------|
-| Start of day | 8:00 AM | Tomorrow, Next Week |
+| Start of day | 8:00 AM | Tomorrow, Next Week, Next Month |
 | End of day | 6:00 PM | This Evening, Tomorrow Evening |
-| Later Today | 15 minutes | Later Today |
+| Later Today | 60 minutes | Later Today |
 | Weekend morning | 10:00 AM | This Weekend |
 | Week starts on | Monday | Next Week |
 | Weekend starts on | Saturday | This Weekend |
