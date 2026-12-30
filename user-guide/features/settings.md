@@ -61,6 +61,23 @@ Options:
 - **Current window** - Opens in your active window
 - **New window** - Opens in a fresh window
 
+### Skip if Already Open
+**Default:** Enabled
+
+If the page is already open when a snooze wakes, use that tab instead of opening a second copy. **Wake now** switches to it; so do scheduled wakes if **Open Woken Tabs in Background** is off. A different page on the same site still opens.
+
+For recurring snoozes, the part of the address after `#` is ignored, so Gmail counts as open in any folder.
+
+### Open Woken Tabs in Background
+**Default:** Enabled
+
+When a snooze wakes on schedule, open its tabs without switching to them. Videos (e.g. YouTube) won't start playing until you view the tab. Clicking **Wake now** still brings tabs to the front.
+
+### Mute Woken Tabs
+**Default:** Enabled
+
+Mute tabs as they wake (scheduled or **Wake now**). Unmute from the speaker icon on the tab or by right-clicking the tab and choosing **Unmute site/tab**. Turn this off if you snooze links that need sound straight away, such as video meetings.
+
 ### Notifications
 **Default:** Enabled
 

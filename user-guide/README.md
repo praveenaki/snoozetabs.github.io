@@ -22,6 +22,7 @@ That's it! Your tab will automatically open when scheduled.
 | Save an article to read "someday" | [Save for Later](features/save-for-later.md) | 1 minute |
 | Open my standup page every morning | [Recurring Snoozes](features/recurring.md) | 2 minutes |
 | Separate work tabs from personal | [Workspaces](features/workspaces.md) | 2 minutes |
+| Back up my tabs, or move them to a new computer | [Backup](features/backup.md) | 1 minute |
 | Access snoozes on another computer | [Google Drive Sync](features/sync.md) | 2 minutes |
 
 ---
@@ -34,6 +35,7 @@ That's it! Your tab will automatically open when scheduled.
 - [Custom Date & Time](features/custom-picker.md) - Schedule tabs for any specific moment
 - [Save for Later](features/save-for-later.md) - Bookmark tabs without a schedule
 - [Keyboard Shortcuts](features/keyboard-shortcuts.md) - Snooze without opening the popup
+- [Backup](features/backup.md) - Check your backup status, download and restore a backup file
 - [Settings](features/settings.md) - Customize times, notifications, and more
 
 ### PRO Features

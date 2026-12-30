@@ -11,6 +11,8 @@ Schedule tabs for any specific date and time when presets don't fit.
 
 ![Custom picker with date and time selection](../assets/screenshots/custom-picker.png)
 
+**On Firefox**, the picker opens in a new tab, because Firefox can't show date pickers in the popup. Your note, tags and "Snooze all" choice come with you.
+
 ## The Custom Picker
 
 ### Date Selection

@@ -27,6 +27,7 @@ Each preset calculates a wake time based on:
 
 ### Example: "This Weekend"
 - If it's Wednesday → Wakes Saturday 10:00 AM
+- If it's Saturday at 8:00 AM → Wakes at 10:00 AM today
 - If it's Saturday afternoon → Wakes next Saturday
 
 ## Keyboard Shortcuts

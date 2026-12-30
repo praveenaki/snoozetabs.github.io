@@ -6,6 +6,7 @@
   - [Custom Date & Time](/features/custom-picker.md)
   - [Keyboard Shortcuts](/features/keyboard-shortcuts.md)
   - [Settings](/features/settings.md)
+  - [Backup](/features/backup.md)
   - [Recurring Snoozes](/features/recurring.md) <span class="pro-badge">PRO</span>
   - [Workspaces](/features/workspaces.md) <span class="pro-badge">PRO</span>
   - [Google Drive Sync](/features/sync.md) <span class="pro-badge">PRO</span>
